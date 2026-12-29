@@ -4704,5 +4704,1325 @@
     "queue_order": 300,
     "planned_date": "2027-01-23",
     "block": "evening"
+  },
+  {
+    "id": "N001",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "5",
+    "concept": "physical capital and productivity",
+    "format": "star reviews",
+    "hook": "digging a hole, before and after capital",
+    "caption": "the spoon years were character building.\n\nLabor productivity = output ÷ hours worked. Better tools, more skills and better technology all raise it.\n\n200 units in 40 hours. What is labor productivity?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N001-1.jpg"
+    ],
+    "alt_text": [
+      "Title: digging a hole, before and after capital. Meme star reviews of One Hole (same worker, different tools). 1 of 5 from with a spoon: started in march. it is a dent.; 3 of 5 from with a shovel: back hurts. hole exists.; 5 of 5 from with an excavator: dug 30 holes by lunch. now they want 40. more physical capital per worker raises productivity: more output from the same hour of work."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 16,
+    "planned_date": "2026-12-30",
+    "block": "morning"
+  },
+  {
+    "id": "N002",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "exam tips",
+    "concept": "exam: nominal or real on the axis",
+    "format": "medical chart",
+    "hook": "your axis label has a condition",
+    "caption": "one word. one point. one grader sighing.\n\nMemory trick: money market has “nominal” because money is measured in nominal dollars. Loanable funds is about real saving and investment.\n\nWhich rate goes on the reserve market graph?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N002-1.jpg"
+    ],
+    "alt_text": [
+      "Title: your axis label has a condition. Meme medical chart. Patient: “Interest rate”, found alone on the vertical axis. Symptoms: missing its first word. Money market: needs “nominal”. Loanable funds: needs “real”. Without treatment: loses 1 point overnight. money market: nominal interest rate. Loanable funds: real interest rate. The wrong word can cost the point."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 17,
+    "planned_date": "2026-12-30",
+    "block": "morning"
+  },
+  {
+    "id": "N003",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "law of supply",
+    "format": "two characters",
+    "hook": "the price of lemonade just tripled",
+    "caption": "the lemons never had a choice.\n\nWhen the price goes up, making more becomes worth it. Quantity supplied rises, and supply itself stays where it was.\n\nLemons get cheaper. Is that a movement along supply or a shift?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N003-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the price of lemonade just tripled. Meme with two characters. Lemonade at $1: “closed. it’s too hot out here.” Lemonade at $3: “i have hired my sister.” law of supply: a higher price raises the quantity supplied. That’s a movement along the curve, not a shift."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 18,
+    "planned_date": "2026-12-30",
+    "block": "morning"
+  },
+  {
+    "id": "N004",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "exam tips",
+    "concept": "exam: macro graph recall",
+    "format": "search bar",
+    "hook": "searches from the night before the macro exam",
+    "caption": "i counted. that's five. macro is lying already.\n\nPractice drawing each one from memory with full labels. If you can draw it, you can usually answer the question.\n\nWhich graph do you always mix up?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N004-1.jpg"
+    ],
+    "alt_text": [
+      "Title: searches from the night before the macro exam. Meme search bar with suggestions: how many graphs are in macro; how many graphs is too many graphs; how many graphs can one person take; how many graphs have an LR in the name; how many graphs if i draw them small. know the four that show up most: AD-AS, money or reserve market, loanable funds and foreign exchange, plus the Phillips curve."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 19,
+    "planned_date": "2026-12-30",
+    "block": "morning"
+  },
+  {
+    "id": "N005",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "4",
+    "concept": "allocative efficiency P = MC",
+    "format": "medical chart",
+    "hook": "is this market producing the right amount?",
+    "caption": "the patient could be making more. the patient is choosing not to.\n\nIf P is greater than MC, people value one more unit above its cost, so too little is being made. That's the monopoly problem.\n\nP = $12 and MC = $7. Is the quantity too high or too low?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N005-1.jpg"
+    ],
+    "alt_text": [
+      "Title: is this market producing the right amount? Meme medical chart. Patient: A Monopoly, P = $12, MC = $7. Symptoms: makes too little, charges too much. Test: P is greater than MC. Patient says: “i feel great actually”. Diagnosis: allocatively inefficient. allocative efficiency is where P = MC: the last unit is worth exactly what it costs to make."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 20,
+    "planned_date": "2026-12-30",
+    "block": "morning"
+  },
+  {
+    "id": "N006",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "4",
+    "concept": "interest-sensitive spending, investment demand",
+    "format": "curve has feelings",
+    "hook": "every business dream has a maximum interest rate",
+    "caption": "at 9% it's a hobby. at 2% it's an empire.\n\nFirms invest when the expected return is higher than the real interest rate. That link is how monetary policy reaches AD.\n\nA project returns 6%. The real interest rate is 4%. Do you build it?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N006-1.jpg"
+    ],
+    "alt_text": [
+      "Title: every business dream has a maximum interest rate. Meme graph with a yellow face. Vertical axis: Real interest rate. Horizontal axis: Investment. Labels: bars or line. The face says: at 9% i sell lemonade at a table; at 2% i AM lemonade. a lower real interest rate raises the quantity of investment, because more projects become worth it."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 21,
+    "planned_date": "2026-12-30",
+    "block": "morning"
+  },
+  {
+    "id": "N007",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "3",
+    "concept": "firm short-run supply curve",
+    "format": "court case",
+    "hook": "the firm’s supply curve was MC all along",
+    "caption": "he was wearing a different name tag.\n\nAt each price the firm produces where P = MC. So reading quantity off MC gives you the supply curve, as long as price covers AVC.\n\nPrice is below minimum AVC. What quantity does the firm supply?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N007-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the firm’s supply curve was MC all along. Meme court case, The People v. Supply Curve. Accusation: “you’re just MC in a hat”. Supply: “only above AVC”. Evidence: seen at P = MC every single time. Verdict: same guy. hat confiscated. a competitive firm’s short-run supply curve is its MC curve above minimum AVC. Below that it supplies zero."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 22,
+    "planned_date": "2026-12-30",
+    "block": "morning"
+  },
+  {
+    "id": "N008",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "3",
+    "concept": "constant and increasing cost industries",
+    "format": "graded FRQ",
+    "hook": "long-run supply, short-term memory",
+    "caption": "everyone opened a bakery and now flour has an agent.\n\nWhen new firms enter, do input costs rise? If yes, the long-run price ends higher. If input costs don't change, it goes back to the original price.\n\nInput costs fall as the industry grows. Which way does long-run supply slope?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N008-1.jpg"
+    ],
+    "alt_text": [
+      "Title: long-run supply, short-term memory. Meme of a graded exam answer. Question: Demand rises in a constant-cost, perfectly competitive industry. Compare the new long-run price with the original one. (1 point) Student writes: the same (1 point); firms enter until profit is 0; all that for nothing. Grader: correct. like my diet. in an increasing-cost industry entry pushes input prices up, so long-run supply slopes up. In a constant-cost one it’s flat."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 23,
+    "planned_date": "2026-12-30",
+    "block": "afternoon"
+  },
+  {
+    "id": "N009",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "investment in macro versus buying stocks",
+    "format": "group chat",
+    "hook": "your uncle says he is “investing”",
+    "caption": "he bought 3 shares and started wearing a vest.\n\nI in C + I + G + NX is business spending on capital, new housing and changes in inventories. Financial purchases aren't in GDP.\n\nA family buys a newly built house: C or I?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N009-1.jpg"
+    ],
+    "alt_text": [
+      "Title: your uncle says he is “investing”. Meme chat with uncle (has a vest and a chart). uncle: just invested $500 :) / You: in what / uncle: stocks / You: that’s not investment / uncle: excuse me / You: did you buy a machine? a factory? a house? / uncle: .i bought a vest / You: that’s consumption. in macro, investment means new capital, homes and inventories. Buying stocks only moves ownership."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 24,
+    "planned_date": "2026-12-30",
+    "block": "afternoon"
+  },
+  {
+    "id": "N010",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "5",
+    "concept": "supply shock shifts the SRPC",
+    "format": "curve has feelings",
+    "hook": "the worst part of the Phillips curve family",
+    "caption": "you know that trade-off? it left.\n\nSRAS left means SRPC right. AD changes move you along the curve, supply shocks move the curve.\n\nOil gets much cheaper. Which way does the SRPC shift?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N010-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the worst part of the Phillips curve family. Meme graph with a yellow face. Vertical axis: Inflation. Horizontal axis: Unemployment. Labels: SRPC1, SRPC2. The face says: i have no job AND bread is $30. a negative supply shock shifts the SRPC right: more inflation and more unemployment together."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 25,
+    "planned_date": "2026-12-30",
+    "block": "afternoon"
+  },
+  {
+    "id": "N011",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "3",
+    "concept": "long-run exit",
+    "format": "email",
+    "hook": "an out-of-office reply that never ends",
+    "caption": "gone fishing. the fish are also unprofitable.\n\nWhen price is below ATC in the long run, some firms leave. The survivors get a higher price and end up at zero economic profit.\n\nAfter firms exit, what happens to the price for the ones who stay?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N011-1.jpg"
+    ],
+    "alt_text": [
+      "Title: an out-of-office reply that never ends. Meme email from Unprofitable Farm #212 to everyone. Subject: Automatic reply: closed. Hello, I am out of the office with no return date. For urgent wheat, please contact farms #1 to #211. My leaving raises their price. You’re welcome, Greg. losses in the long run make firms exit. Market supply shifts left and price rises until losses are gone."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 26,
+    "planned_date": "2026-12-30",
+    "block": "afternoon"
+  },
+  {
+    "id": "N012",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "3",
+    "concept": "gains from specialization",
+    "format": "star reviews",
+    "hook": "sandwich shop where everyone does everything",
+    "caption": "dave has found his calling. it is lettuce.\n\nThis is why marginal product can rise for the first few workers before diminishing returns begin.\n\nWhy can't specialization raise marginal product forever?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N012-1.jpg"
+    ],
+    "alt_text": [
+      "Title: sandwich shop where everyone does everything. Meme star reviews of The Sandwich Shop (before and after giving people one job). 1 of 5 from before: one man, all jobs: he cut bread, took money and cried on both; 4 of 5 from after: three people, one job each: i blinked and had lunch; 5 of 5 from dave, lettuce: i AM the lettuce. specialization raises marginal product at first: workers stop switching tasks and get faster at one."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 27,
+    "planned_date": "2026-12-30",
+    "block": "afternoon"
+  },
+  {
+    "id": "N013",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "deflation",
+    "format": "tombstone",
+    "hook": "prices kept falling and nobody bought anything",
+    "caption": "he waited for a better price. so did everyone else. forever.\n\nFalling prices sound great, but a fixed debt becomes harder to repay when wages and prices drop.\n\nInflation goes from 5% to 2%. Is that deflation or disinflation?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N013-1.jpg"
+    ],
+    "alt_text": [
+      "Title: prices kept falling and nobody bought anything. Meme tombstone at night. R.I.P. The Sofa Store, grand opening – 60% off. “i’ll wait, it’ll be cheaper tomorrow” said everyone. deflation: the price level falls. People delay spending and debts get heavier in real terms."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 28,
+    "planned_date": "2026-12-30",
+    "block": "afternoon"
+  },
+  {
+    "id": "N014",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "market equilibrium",
+    "format": "curve has feelings",
+    "hook": "supply and demand finally agree on something",
+    "caption": "nobody is happy. that's how you know it's fair.\n\nBuyers want it lower, sellers want it higher. If price is anywhere else, the surplus or shortage pushes it back here.\n\nThe price is above equilibrium. What pushes it back down?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N014-1.jpg"
+    ],
+    "alt_text": [
+      "Title: supply and demand finally agree on something. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Quantity. Labels: S, D. The face says: she wants $5. he wants $50.; it’s $20. go home. at equilibrium quantity supplied equals quantity demanded. Above it there’s a surplus, below it a shortage."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 29,
+    "planned_date": "2026-12-30",
+    "block": "evening"
+  },
+  {
+    "id": "N015",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "menu costs and shoe-leather costs",
+    "format": "lock screen",
+    "hook": "the menu changed three times during lunch",
+    "caption": "the soup went up while i was eating it.\n\nWhen prices move fast, businesses spend time and money updating them, and people waste effort keeping less cash.\n\nWhich one is this: a shop paying to print new price tags every week?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N015-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the menu changed three times during lunch. Meme phone lock screen, 12:42, café, high inflation, table 6. MENU v3: soup is now $14; MENU v2: soup is now $11; MENU v1: welcome! soup is $9 today :); PRINTER: i’m begging you. inflation has real costs: menu costs of changing prices and shoe-leather costs of avoiding cash."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 30,
+    "planned_date": "2026-12-30",
+    "block": "evening"
+  },
+  {
+    "id": "N016",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "6",
+    "concept": "currency depreciation",
+    "format": "tombstone",
+    "hook": "our currency before the vacation vs. after",
+    "caption": "he once bought a whole dinner. now he buys the bread.\n\nDepreciation hurts importers and tourists going abroad. It helps exporters, because foreign buyers get a discount.\n\nOur currency depreciates. What happens to net exports?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N016-1.jpg"
+    ],
+    "alt_text": [
+      "Title: our currency before the vacation vs. after. Meme tombstone at night. R.I.P. Our Exchange Rate, strong – airport. beloved by tourists. left us at the currency desk. a currency depreciates when its supply rises or demand falls. Imports and trips abroad cost more, exports get cheaper."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 31,
+    "planned_date": "2026-12-30",
+    "block": "evening"
+  },
+  {
+    "id": "N017",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "1",
+    "concept": "marginal analysis MB = MC",
+    "format": "receipt",
+    "hook": "the bill for “five more minutes”",
+    "caption": "snooze number four was operating at a loss.\n\nRational choice happens one unit at a time. You don't ask “is sleep good?”, you ask “is this next five minutes worth it?”\n\nAt which snooze does marginal cost pass marginal benefit?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N017-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the bill for “five more minutes”. Meme receipt from SNOOZE BUTTON, each unit: 5 minutes. snooze 1 worth it; snooze 2 worth it; snooze 3 breakfast; snooze 4 the bus; snooze 5 your grade. Total: should’ve been 2. MB = MC was right there. do more only while marginal benefit is at least marginal cost. The best amount is where they are equal."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 32,
+    "planned_date": "2026-12-30",
+    "block": "evening"
+  },
+  {
+    "id": "N018",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "income elasticity, luxuries",
+    "format": "bad multiple choice",
+    "hook": "my income rose 10% and i became unbearable",
+    "caption": "i own a cheese knife now. it only does cheese.\n\nPositive = normal good. Negative = inferior good. Greater than 1 = quantity grows faster than income.\n\nIncome rises 10% and you buy 5% less instant soup. What is the income elasticity?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N018-1.jpg"
+    ],
+    "alt_text": [
+      "Title: my income rose 10% and i became unbearable. Meme multiple choice. Your income rises 10%. You buy 30% more fancy cheese. Fancy cheese is: A: an inferior good. B: a complement to sadness. C: a normal good, income elasticity 3. D: a personality. me: D. ask me about my cheese. C. Income elasticity = 30% ÷ 10% = 3. Above 1 means a normal good that is a luxury."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 33,
+    "planned_date": "2026-12-30",
+    "block": "evening"
+  },
+  {
+    "id": "N019",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "income approach to GDP",
+    "format": "two characters",
+    "hook": "two accountants, one GDP",
+    "caption": "they've been in the same office for 30 years and never made eye contact.\n\nEvery dollar spent on final output becomes someone's income. So both ways of counting must match.\n\nWhich four types of income go into the income approach?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N019-1.jpg"
+    ],
+    "alt_text": [
+      "Title: two accountants, one GDP. Meme with two characters. Counts what you spent: “$20 trillion.” Counts what you earned: “$20 trillion. i did it first.” expenditure approach: add all spending. Income approach: add wages, rent, interest and profit. Same answer."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 34,
+    "planned_date": "2026-12-30",
+    "block": "evening"
+  },
+  {
+    "id": "N020",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "elasticity along a linear demand curve",
+    "format": "curve has feelings",
+    "hook": "one straight line, two personalities",
+    "caption": "same line. completely different person after the midpoint.\n\nAt the top, a price cut raises total revenue. At the bottom, a price cut lowers it. At the midpoint it's unit elastic and revenue is at its maximum.\n\nIs slope the same thing as elasticity?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N020-1.jpg"
+    ],
+    "alt_text": [
+      "Title: one straight line, two personalities. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Quantity. Labels: unit elastic. The face says: raise it $1 and i walk; whatever. it’s cheap. on a linear demand curve, demand is elastic at high prices and inelastic at low prices. Slope is constant, elasticity isn’t."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 35,
+    "planned_date": "2026-12-30",
+    "block": "evening"
+  },
+  {
+    "id": "N021",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "underemployment and hidden slack",
+    "format": "star reviews",
+    "hook": "the unemployment rate, reviewed by people it missed",
+    "caption": "technically employed is the saddest phrase in statistics.\n\nThe official rate counts anyone with a job, even a few hours a week. That can make the labor market look better than it feels.\n\nA chemist drives a taxi while looking for a lab job. Employed or unemployed?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N021-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the unemployment rate, reviewed by people it missed. Meme star reviews of The Unemployment Rate (4.1% and very proud of it). 1 of 5 from PhD, making smoothies: he said i’m “doing great”; 2 of 5 from works 6 hours a week: counted me as a full success story; 5 of 5 from press release: love this guy. underemployed workers, like part-timers who want full-time jobs, still count as employed."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 36,
+    "planned_date": "2026-12-31",
+    "block": "morning"
+  },
+  {
+    "id": "N022",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "1",
+    "concept": "terms of trade",
+    "format": "group chat",
+    "hook": "trade negotiations between two broke countries",
+    "caption": "they shook hands and both got richer. suspicious.\n\nA fish costs me 1 coconut to make. It costs you 4. Any price between 1 and 4 coconuts makes both of us better off.\n\nWould a price of 5 coconuts per fish work for the buyer?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N022-1.jpg"
+    ],
+    "alt_text": [
+      "Title: trade negotiations between two broke countries. Meme chat with island next door (fish costs them 4 coconuts to make). You: i’ll sell you fish. 5 coconuts each / island next door: i can make my own for 4 / You: ok 3 / island next door: what does it cost YOU / You: that’s private / island next door: it’s 1 isn’t it / You: .3 is my final offer / island next door: deal. terms of trade must fall between the two opportunity costs, or one side is better off staying home."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 37,
+    "planned_date": "2026-12-31",
+    "block": "morning"
+  },
+  {
+    "id": "N023",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "5",
+    "concept": "labor supply shifters",
+    "format": "curve has feelings",
+    "hook": "everyone learned to code at the same time",
+    "caption": "“learn to code” said everyone to everyone.\n\nPopulation, training, preferences and other job options move labor supply. More qualified applicants means a lower equilibrium wage.\n\nThe job gets a reputation for being miserable. Which way does labor supply shift?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N023-1.jpg"
+    ],
+    "alt_text": [
+      "Title: everyone learned to code at the same time. Meme graph with a yellow face. Vertical axis: Wage. Horizontal axis: Coders. Labels: SL1, SL2, DL. The face says: you too? you TOO?? more workers with the skill shifts labor supply right: employment rises and the wage falls."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 38,
+    "planned_date": "2026-12-31",
+    "block": "morning"
+  },
+  {
+    "id": "N024",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "5",
+    "concept": "policy mix: fiscal and monetary together",
+    "format": "two characters",
+    "hook": "congress and the Fed, driving one car",
+    "caption": "the economy is in the back seat. it wants to go home.\n\nFiscal pushes AD left, monetary pushes AD right. Both push the interest rate down, but real GDP depends on which one is stronger.\n\nBoth are expansionary. What happens to real GDP for sure, and what is unclear?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N024-1.jpg"
+    ],
+    "alt_text": [
+      "Title: congress and the Fed, driving one car. Meme with two characters. Congress: “i’m braking.” The Fed: “i’m on the gas. where are we going”. contractionary fiscal + expansionary monetary policy: interest rates fall for sure, but the effect on output is unclear."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 39,
+    "planned_date": "2026-12-31",
+    "block": "morning"
+  },
+  {
+    "id": "N025",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "disinflation versus deflation",
+    "format": "bad multiple choice",
+    "hook": "inflation fell. did prices?",
+    "caption": "“inflation is down” and yet the sandwich is not.\n\nDisinflation = lower but positive inflation. Deflation = negative inflation, the price level actually falls.\n\nCPI goes 100, 108, 111. Which year had disinflation?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N025-1.jpg"
+    ],
+    "alt_text": [
+      "Title: inflation fell. did prices? Meme multiple choice. Inflation falls from 8% to 3%. The price level is: A: falling, finally. B: still rising, just slower. C: back to 2015. D: sorry. my wallet: A?? please say A. B. Inflation fell from 8% to 3%, but it’s still positive, so prices rise more slowly. That’s disinflation."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 40,
+    "planned_date": "2026-12-31",
+    "block": "morning"
+  },
+  {
+    "id": "N026",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "exam tips",
+    "concept": "exam: process of elimination",
+    "format": "pie chart",
+    "hook": "how i choose between B and C",
+    "caption": "C has never loved me back.\n\nWrong answers aren't punished on the AP exam. Eliminate, choose, move on. Changing your answer is fine if you found a real reason.\n\nDo you trust your first instinct?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N026-1.jpg"
+    ],
+    "alt_text": [
+      "Title: how i choose between B and C. Meme pie chart: economics 15%; “there were already three Bs” 35%; C looks confident 30%; panic with a pencil 20%. cross out what is clearly wrong first. With two options left, even a pure guess is 50/50."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 41,
+    "planned_date": "2026-12-31",
+    "block": "morning"
+  },
+  {
+    "id": "N027",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "3",
+    "concept": "recession from a fall in AD",
+    "format": "curve has feelings",
+    "hook": "AD left and took the jobs with it",
+    "caption": "she only moved a little. 2 million people noticed.\n\nIn the short run, less spending means less output and fewer jobs. The distance between Y1 and Yf is a recessionary gap.\n\nName one event that could cause this shift.\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N027-1.jpg"
+    ],
+    "alt_text": [
+      "Title: AD left and took the jobs with it. Meme graph with a yellow face. Vertical axis: Price level. Horizontal axis: Real GDP. Labels: LRAS, SRAS, AD1, AD2, Yf. The face says: everyone decided to save money. on me. AD shifts left: real GDP falls below Yf, the price level falls and cyclical unemployment rises."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 42,
+    "planned_date": "2026-12-31",
+    "block": "morning"
+  },
+  {
+    "id": "N028",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "4",
+    "concept": "stocks versus bonds",
+    "format": "group chat",
+    "hook": "a stock and a bond at the same funeral",
+    "caption": "the company died. they read the will.\n\nBonds pay fixed interest, stocks share in profits and losses. Higher risk usually comes with a higher expected return.\n\nWho owns part of the company: the stockholder or the bondholder?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N028-1.jpg"
+    ],
+    "alt_text": [
+      "Title: a stock and a bond at the same funeral. Meme chat with remembering SofaCorp (stock and bond, creditors’ row). stock: we were owners. we had dreams / bond: i lent him money. where’s my money / stock: have some respect / bond: it says here i go first / lawyer: he goes first / stock: what’s left for me / lawyer: a chair. a stock is ownership. A bond is a loan. If the company does badly, bondholders get paid first."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 43,
+    "planned_date": "2026-12-31",
+    "block": "afternoon"
+  },
+  {
+    "id": "N029",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "4",
+    "concept": "regulating a monopoly",
+    "format": "lock screen",
+    "hook": "the regulator has entered the monopoly’s phone",
+    "caption": "his yacht just got a text.\n\nP = MC is socially optimal. P = ATC, the fair-return price, gives zero economic profit. Without regulation he picks MR = MC and charges the demand price.\n\nWhich regulated price gives zero economic profit?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N029-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the regulator has entered the monopoly’s phone. Meme phone lock screen, 8:00, the last good morning. REGULATOR: hi. your new price is P = MC.; MONOPOLY: that’s below my ATC. i’ll lose money; REGULATOR: fine. P = ATC. zero economic profit.; YACHT: what does zero mean for us. a price cap at P = MC gives the efficient quantity. For a natural monopoly it causes losses, so many use P = ATC."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 44,
+    "planned_date": "2026-12-31",
+    "block": "afternoon"
+  },
+  {
+    "id": "N030",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "5",
+    "concept": "infrastructure and R&D policy",
+    "format": "patch notes",
+    "hook": "the government shipped a railroad",
+    "caption": "release notes from 2041.\n\nIn the short run it's more G, so AD shifts right. In the long run it raises productive capacity, so LRAS shifts right too.\n\nWhich effect comes first, AD or LRAS?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N030-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the government shipped a railroad. Meme written as game patch notes. Buffed: Productivity, LRAS, eventually, Train selfies. Nerfed: Travel time, Transport costs, The old bus company. Known bug: Track 4 ends in a field. The field is very productive now. Dev comment: only 11 years late. a new record. public spending on infrastructure, research and education can raise productivity and shift LRAS right."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 45,
+    "planned_date": "2026-12-31",
+    "block": "afternoon"
+  },
+  {
+    "id": "N031",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "6",
+    "concept": "socially optimal quantity MSB = MSC",
+    "format": "bad multiple choice",
+    "hook": "how much pollution is the right amount?",
+    "caption": "D is currently in charge.\n\nCutting the first ton of pollution is cheap. Cutting the last one might cost everything. Stop where the extra benefit equals the extra cost.\n\nWhat happens to total surplus if we go past MSB = MSC?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N031-1.jpg"
+    ],
+    "alt_text": [
+      "Title: how much pollution is the right amount? Meme multiple choice. The socially optimal amount of output for a factory that pollutes is where: A: pollution is zero. B: the factory feels good about itself. C: MSB = MSC. D: the fish stop calling. the factory: B. i feel amazing. C. The efficient level is where MSB = MSC. Usually that’s not zero, because getting to zero costs a lot too."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 46,
+    "planned_date": "2026-12-31",
+    "block": "afternoon"
+  },
+  {
+    "id": "N032",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "quotas",
+    "format": "curve has feelings",
+    "hook": "the government limited how many you can sell",
+    "caption": "the number stops here. the price does not.\n\nWith fewer units allowed, buyers compete for them and the price climbs the demand curve. The trades that would have happened between Qquota and Qe are lost.\n\nWhat happens if the quota is set above the equilibrium quantity?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N032-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the government limited how many you can sell. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Taxi rides. Labels: S, D, quota, Qe, Qq. The face says: we were 140 rides. we had plans. a quota below equilibrium cuts quantity, raises the price buyers pay and creates deadweight loss."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 47,
+    "planned_date": "2026-12-31",
+    "block": "afternoon"
+  },
+  {
+    "id": "N033",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "real GDP growth rate",
+    "format": "breaking news",
+    "hook": "the economy’s year in review",
+    "caption": "new year, same formula, slightly larger pizza.\n\nAlways divide by the old number. Real growth uses real GDP, so inflation can't make the year look better than it was.\n\nReal GDP goes from 206 to 212.18. What is the growth rate?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N033-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the economy’s year in review. Meme news broadcast. Headline: Economy ends year slightly larger The character says: “up 3%! i also gained 3%. unrelated.” Ticker: LAST YEAR: 200 / THIS YEAR: 206 / RESOLUTION: 212. growth rate = (new − old) ÷ old × 100. Real GDP from 200 to 206 is 3% growth."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 48,
+    "planned_date": "2026-12-31",
+    "block": "afternoon"
+  },
+  {
+    "id": "N034",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "4",
+    "concept": "M1, M2 and the monetary base",
+    "format": "weather forecast",
+    "hook": "money supply, from liquid to frozen",
+    "caption": "chance of rain: high. chance of selling the house by friday: none.\n\nThe monetary base is currency in circulation plus bank reserves. M2 includes everything in M1.\n\nYou move $500 from checking into a small time deposit. What happens to M1 and M2?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N034-1.jpg"
+    ],
+    "alt_text": [
+      "Title: money supply, from liquid to frozen. Meme weather forecast. cash: flowing. in your hand.; checking: still liquid. swipe.; time dep.: M2. frozen until june.; house: ice age. not in M anything. M1: cash in circulation, checking and savings deposits. M2 adds small time deposits and retail money funds. A house isn’t money."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 49,
+    "planned_date": "2026-12-31",
+    "block": "evening"
+  },
+  {
+    "id": "N035",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "3",
+    "concept": "marginal cost and marginal product",
+    "format": "two characters",
+    "hook": "MP and MC have never been happy on the same day",
+    "caption": "one of them is always crying in the walk-in fridge.\n\nIf a new worker adds a lot of output, each extra unit is cheap. If they add almost nothing, each extra unit gets expensive. MC = wage ÷ MP.\n\nThe wage is $20 and MP is 5. What is marginal cost?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N035-1.jpg"
+    ],
+    "alt_text": [
+      "Title: MP and MC have never been happy on the same day. Meme with two characters. Marginal product: “worker 9 made one (1) sandwich.” Marginal cost: “and that sandwich cost $120.” when marginal product rises, marginal cost falls, and the other way around. MC is the mirror image of MP."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 50,
+    "planned_date": "2026-12-31",
+    "block": "evening"
+  },
+  {
+    "id": "N036",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "6",
+    "concept": "antitrust policy",
+    "format": "missing poster",
+    "hook": "his only competitor disappeared after lunch",
+    "caption": "they went into one meeting as two companies.\n\nLess competition means higher prices, less output and more deadweight loss. Antitrust policy tries to keep that from happening.\n\nWhy might a merger still lower costs?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N036-1.jpg"
+    ],
+    "alt_text": [
+      "Title: his only competitor disappeared after lunch. Meme poster: MISSING, The Other Company. Last seen: signing something over dessert. Its rival says: “we’re one big family now”. Prices since: up 40%. antitrust laws block mergers and collusion that give firms too much market power."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 51,
+    "planned_date": "2026-12-31",
+    "block": "evening"
+  },
+  {
+    "id": "N037",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "3",
+    "concept": "demand-pull versus cost-push inflation",
+    "format": "court case",
+    "hook": "who raised the price of everything?",
+    "caption": "two suspects. only one of them left the jobs alive.\n\nBoth raise the price level. If real GDP rose too, demand did it. If real GDP fell, supply did it.\n\nPrices up, unemployment up. Which one is guilty?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N037-1.jpg"
+    ],
+    "alt_text": [
+      "Title: who raised the price of everything? Meme court case, The People v. Inflation. Suspect 1: Demand-Pull. seen shopping. Suspect 2: Cost-Push. seen near the oil. Clue: real GDP was found lower than before. Verdict: Cost-Push. guilty. demand-pull: AD shifts right, output up. Cost-push: SRAS shifts left, output down. Look at real GDP to tell them apart."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 52,
+    "planned_date": "2026-12-31",
+    "block": "evening"
+  },
+  {
+    "id": "N038",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "6",
+    "concept": "per-unit subsidy to producers",
+    "format": "curve has feelings",
+    "hook": "the government paid them to make more broccoli",
+    "caption": "nobody asked the children.\n\nThe seller gets the market price plus the subsidy, so each unit is cheaper to supply. Taxpayers cover the difference.\n\nWithout any externality, does this subsidy create deadweight loss?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N038-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the government paid them to make more broccoli. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Broccoli. Labels: S1, S2, D. The face says: why is there MORE of it. a per-unit subsidy to sellers shifts supply right: price falls and quantity rises."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 53,
+    "planned_date": "2026-12-31",
+    "block": "evening"
+  },
+  {
+    "id": "N039",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "5",
+    "concept": "labor demand shifters",
+    "format": "search bar",
+    "hook": "what a worried employee types at lunch",
+    "caption": "private browsing. company wifi.\n\nA new wage moves the firm along its labor demand curve. A change in MRP shifts the whole thing.\n\nThe price of the product rises. Which way does labor demand shift?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N039-1.jpg"
+    ],
+    "alt_text": [
+      "Title: what a worried employee types at lunch. Meme search bar with suggestions: will they still need me if our product gets cheaper; will they still need me if the machine gets cheaper; will they still need me if i get more productive; will they still need me if i ask for a raise (move along); will they still need me if the machine has a nicer laugh. labor demand shifts with the product’s price, productivity and the price of other inputs. Not with the wage."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 54,
+    "planned_date": "2026-12-31",
+    "block": "evening"
+  },
+  {
+    "id": "N040",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "transfer payments are not in GDP",
+    "format": "error window",
+    "hook": "grandma’s pension tried to join G",
+    "caption": "she is not upset. she is just disappointed in macro.\n\nG counts government purchases of goods and services. A transfer moves money. It shows up in C later, when she spends it.\n\nGrandma spends $40 of the pension on yarn. Which part of GDP goes up?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N040-1.jpg"
+    ],
+    "alt_text": [
+      "Title: grandma’s pension tried to join G. Meme error window. Nothing was produced. This payment moved money from one person to another. Please produce something and try again. Buttons: Knit a scarf, Tell grandma. transfer payments such as pensions and unemployment benefits aren’t in G. Nothing new was produced."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 55,
+    "planned_date": "2026-12-31",
+    "block": "evening"
+  },
+  {
+    "id": "N041",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "6",
+    "concept": "supply of a currency in the FX market",
+    "format": "curve has feelings",
+    "hook": "everyone here wants foreign stuff",
+    "caption": "we didn't lose the dollars. we traded them for 9 million sneakers.\n\nDemand for dollars comes from foreigners who want US goods and assets. Supply of dollars comes from Americans who want foreign ones.\n\nWhat happens to the yen in this story?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N041-1.jpg"
+    ],
+    "alt_text": [
+      "Title: everyone here wants foreign stuff. Meme graph with a yellow face. Vertical axis: Yen per dollar. Horizontal axis: Quantity of dollars. Labels: S1, S2, D. The face says: there are too many of us out here. to buy imports, people supply their own currency. More supply of dollars makes the dollar depreciate."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 56,
+    "planned_date": "2027-01-01",
+    "block": "morning"
+  },
+  {
+    "id": "N042",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "exam tips",
+    "concept": "exam: cramming versus spacing",
+    "format": "tombstone",
+    "hook": "she opened the textbook for the first time at 11 pm",
+    "caption": "cause of death: chapter 1 of 60.\n\nHour one teaches you a lot. Hour six teaches you what the ceiling looks like. Spread the hours out and each one is worth more.\n\nHow many days before a test do you really start?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N042-1.jpg"
+    ],
+    "alt_text": [
+      "Title: she opened the textbook for the first time at 11 pm. Meme tombstone at night. R.I.P. My Confidence, september – page 3. she thought it was “basically common sense”. one night of cramming has diminishing marginal returns. Several short sessions beat one long one."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 57,
+    "planned_date": "2027-01-01",
+    "block": "morning"
+  },
+  {
+    "id": "N043",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "3",
+    "concept": "expectations and business confidence",
+    "format": "weather forecast",
+    "hook": "business confidence for the new year",
+    "caption": "the forecast causes the weather. nobody likes to talk about it.\n\nInvestment depends on expected profit. Optimism raises I today, even though nothing has happened yet.\n\nFirms suddenly expect weak sales. Which component of AD falls?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N043-1.jpg"
+    ],
+    "alt_text": [
+      "Title: business confidence for the new year. Meme weather forecast. january 1: “this is OUR year.” orders 9 machines.; january 2: read one email. orders 2.; january 3: saw a chart. sells the chairs.; january 4: “next year is our year.” when firms expect good times they invest more and AD shifts right. When they expect bad times, AD shifts left."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 58,
+    "planned_date": "2027-01-01",
+    "block": "morning"
+  },
+  {
+    "id": "N044",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "3",
+    "concept": "autonomous consumption",
+    "format": "pie chart",
+    "hook": "my new year budget, by category",
+    "caption": "january me writes checks december me already spent.\n\nConsumption = autonomous consumption + MPC × disposable income. Some spending happens before you earn a cent.\n\nYour income is $0 this month. What do you still spend on?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N044-1.jpg"
+    ],
+    "alt_text": [
+      "Title: my new year budget, by category. Meme pie chart: subscriptions i forgot about 40%; one healthy vegetable, for the photo 10%; paying back december 35%; savings (it’s a drawing of money) 15%. autonomous spending happens even with zero income. You pay for it by borrowing or using savings."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 59,
+    "planned_date": "2027-01-01",
+    "block": "morning"
+  },
+  {
+    "id": "N045",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "exam tips",
+    "concept": "exam: FRQ reading period",
+    "format": "graded FRQ",
+    "hook": "my notes from the 10-minute reading period",
+    "caption": "ten minutes of planning. zero minutes of plan.\n\nThe free-response section is one hour, and the first 10 minutes are for reading. Read every part, sketch your graphs and decide your order before you start writing.\n\nDo you start with the long question or a short one?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N045-1.jpg"
+    ],
+    "alt_text": [
+      "Title: my notes from the 10-minute reading period. Meme of a graded exam answer. Question: Reading period: 10 minutes. Read the questions and plan your answers. Student writes: 1. read question 1; 2. see part (d). close booklet; 3. think about soup. Grader: 3 is not a plan. sketch the graphs. use the 10-minute reading period to read all three questions, sketch the graphs and pick the easiest one to start with."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 60,
+    "planned_date": "2027-01-01",
+    "block": "morning"
+  },
+  {
+    "id": "N046",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "demand: expected future prices",
+    "format": "breaking news",
+    "hook": "someone said “prices might go up tomorrow”",
+    "caption": "the shortage was fictional until everyone believed in it.\n\nExpectations are a shifter of demand. So is income, tastes, number of buyers and the prices of related goods.\n\nIf buyers expect a big sale next week, which way does demand shift today?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N046-1.jpg"
+    ],
+    "alt_text": [
+      "Title: someone said “prices might go up tomorrow”. Meme news broadcast. Headline: Rumor empties toilet paper aisle The character says: “i bought 200 rolls. for one person. me.” Ticker: DEMAND SHIFTS RIGHT TODAY / TOMORROW: STILL A RUMOR. if buyers expect higher prices later, demand shifts right today. The price goes up now."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 61,
+    "planned_date": "2027-01-01",
+    "block": "morning"
+  },
+  {
+    "id": "N047",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "4",
+    "concept": "national saving: private and public",
+    "format": "curve has feelings",
+    "hook": "the whole country decided to skip coffee",
+    "caption": "nine million sad kitchens built one very happy factory.\n\nNational saving = private saving + public saving. A government surplus adds to it, a deficit takes away from it.\n\nThe government runs a bigger deficit. What happens to public saving?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N047-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the whole country decided to skip coffee. Meme graph with a yellow face. Vertical axis: Real interest rate. Horizontal axis: Loanable funds. Labels: S1, S2, D. The face says: thank you for your sacrifice. more saving shifts the supply of loanable funds right: the real interest rate falls and investment rises."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 62,
+    "planned_date": "2027-01-01",
+    "block": "morning"
+  },
+  {
+    "id": "N048",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "6",
+    "concept": "calculating exchange rates",
+    "format": "graded FRQ",
+    "hook": "the exchange rate question, one brain cell left",
+    "caption": "almost paid $1,000 for tacos.\n\nTo flip an exchange rate, take 1 divided by it. Then check whether the answer makes sense.\n\n$1 = 0.80 euro. How many dollars is one euro?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N048-1.jpg"
+    ],
+    "alt_text": [
+      "Title: the exchange rate question, one brain cell left. Meme of a graded exam answer. Question: $1 = 5 pesos. How many US dollars does a 200-peso dinner cost? (1 point) Student writes: 200 x 5 = $1,000 ??; nobody eats that much; 200 / 5 = $40 (1 point). Grader: saved by hunger. $1 = 5 pesos, so 1 peso = 1 ÷ 5 = $0.20. A 200-peso dinner costs 200 × 0.20 = $40."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 63,
+    "planned_date": "2027-01-01",
+    "block": "afternoon"
+  },
+  {
+    "id": "N049",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "3",
+    "concept": "short run versus long run",
+    "format": "group chat",
+    "hook": "“short run” does not mean what your watch thinks",
+    "caption": "in the long run you can move out. in the short run you have a lease.\n\nFor a food truck the long run may be a week. For a nuclear plant it's ten years.\n\nAre there any fixed costs in the long run?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N049-1.jpg"
+    ],
+    "alt_text": [
+      "Title: “short run” does not mean what your watch thinks. Meme chat with your factory (stuck with you until the lease ends). You: we need a bigger building / your factory: we’re in the short run / You: how long is that / your factory: until you can change me / You: so like 3 months? / your factory: until. you. can. change. me. / You: are you ok / your factory: i’m fixed. short run: at least one input is fixed. Long run: everything can change. It’s about inputs, not months."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 64,
+    "planned_date": "2027-01-01",
+    "block": "afternoon"
+  },
+  {
+    "id": "N050",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "5",
+    "concept": "perfectly competitive labor market, wage taker",
+    "format": "court case",
+    "hook": "one small firm tried to pay less",
+    "caption": "he offered $14 in a $15 town.\n\nEach firm is too small to affect the wage, so it faces perfectly elastic labor supply. Pay less and nobody shows up. No reason to pay more either.\n\nWhat does one firm's labor supply curve look like in this market?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N050-1.jpg"
+    ],
+    "alt_text": [
+      "Title: one small firm tried to pay less. Meme court case, Firm #88 v. The Going Wage. Market wage: $15. Firm offered: $14 and “exposure”. Applicants: 0. Verdict: pay $15 or make the sandwiches yourself. in a competitive labor market a firm is a wage taker: the market sets the wage, and MRC = wage."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 65,
+    "planned_date": "2027-01-01",
+    "block": "afternoon"
+  },
+  {
+    "id": "N051",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "real GDP per capita",
+    "format": "breaking news",
+    "hook": "economy doubled. population tripled.",
+    "caption": "bigger pie. so many more forks.\n\nFor comparing living standards, use real GDP per person. Total GDP only tells you how big the whole economy is.\n\nReal GDP grows 3% and population grows 1%. Roughly how fast does real GDP per person grow?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N051-1.jpg"
+    ],
+    "alt_text": [
+      "Title: economy doubled. population tripled. Meme news broadcast. Headline: Record GDP, record line for GDP The character says: “biggest pizza in our history. one olive each.” Ticker: REAL GDP x2 / POPULATION x3 / GDP PER PERSON: DOWN A THIRD. real GDP per capita = real GDP ÷ population. If people grow faster than output, each person has less."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 66,
+    "planned_date": "2027-01-01",
+    "block": "afternoon"
+  },
+  {
+    "id": "N052",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "1",
+    "concept": "PPC: technology in one good",
+    "format": "curve has feelings",
+    "hook": "they improved the pizza robot. only the pizza robot.",
+    "caption": "progress, but only in the cheese direction.\n\nIf technology improves for just one good, the maximum of that good rises. If you make none of it, nothing changed for you.\n\nWhat kind of change would shift both ends outward?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N052-1.jpg"
+    ],
+    "alt_text": [
+      "Title: they improved the pizza robot. only the pizza robot. Meme graph with a yellow face. Vertical axis: Books. Horizontal axis: Pizzas. Labels: PPC1, PPC2. The face says: nothing for books? ok. better technology for one good pivots the PPC: that intercept moves out, the other one stays."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 67,
+    "planned_date": "2027-01-01",
+    "block": "afternoon"
+  },
+  {
+    "id": "N053",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "demand: tastes and trends",
+    "format": "tombstone",
+    "hook": "he was cool for eleven days",
+    "caption": "41,000 of them are still in the warehouse. waiting.\n\nTastes are a determinant of demand. The trend ends, the whole curve moves left, and both price and quantity fall.\n\nWhich trend's demand curve would you like to see shift left forever?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N053-1.jpg"
+    ],
+    "alt_text": [
+      "Title: he was cool for eleven days. Meme tombstone at night. R.I.P. The Trend, a tuesday – the next saturday. your uncle bought one. it was over. when tastes change, demand shifts left at every price. A discount can’t bring the old curve back."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 68,
+    "planned_date": "2027-01-01",
+    "block": "afternoon"
+  },
+  {
+    "id": "N054",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "3",
+    "concept": "determinants of SRAS: productivity and wages",
+    "format": "dating profile",
+    "hook": "SRAS shifts for all the wrong reasons",
+    "caption": "moves left at the first sign of expensive oil.\n\nAnything that changes production costs across the economy moves SRAS. Cheaper inputs or higher productivity: right. Higher wages: left.\n\nNominal wages rise across the country. Which way does SRAS shift?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N054-1.jpg"
+    ],
+    "alt_text": [
+      "Title: SRAS shifts for all the wrong reasons. Meme dating profile for SRAS, slopes up, moves a lot. About me: Oil gets expensive, I leave. Nothing personal. I’m looking for: Cheap inputs and productive people. My red flag: One wage increase and I’m already packing. SRAS shifts with input prices, productivity, expected inflation and supply shocks. A change in the price level moves you along it."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 69,
+    "planned_date": "2027-01-01",
+    "block": "evening"
+  },
+  {
+    "id": "N055",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "6",
+    "concept": "progressive and regressive taxes",
+    "format": "weather forecast",
+    "hook": "tax forecast by income",
+    "caption": "scattered brackets with a chance of loopholes.\n\nLook at the percentage of income, not the dollars. A $100 flat fee is regressive because it hurts a small paycheck more.\n\nA $50 fee that everyone pays: progressive, proportional or regressive?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N055-1.jpg"
+    ],
+    "alt_text": [
+      "Title: tax forecast by income. Meme weather forecast. progressive: rich pay a higher %. mild complaining on yachts.; flat rate: everyone pays 10%. everyone sighs equally.; regressive: $5 fee. for him a tip. for you, lunch. progressive: the rate rises with income. Regressive: it takes a bigger share from low incomes. Proportional: same rate for all."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 70,
+    "planned_date": "2027-01-01",
+    "block": "evening"
+  },
+  {
+    "id": "N056",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "4",
+    "concept": "monopoly avoids inelastic demand",
+    "format": "curve has feelings",
+    "hook": "where you will never find a monopolist",
+    "caption": "a wildlife documentary with no wildlife.\n\nMR is zero at the midpoint of a linear demand curve. Past that, each extra unit reduces total revenue. No profit maximizer goes there.\n\nMC is above zero. Is MR above or below zero at the profit-maximizing quantity?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N056-1.jpg"
+    ],
+    "alt_text": [
+      "Title: where you will never find a monopolist. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Quantity. Labels: MR, MR = 0. The face says: he left a map. he crossed out this side. where demand is inelastic, MR is negative. Selling more lowers revenue and still costs money, so a monopolist stays out."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 71,
+    "planned_date": "2027-01-01",
+    "block": "evening"
+  },
+  {
+    "id": "N057",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "5",
+    "concept": "budget surplus",
+    "format": "missing poster",
+    "hook": "this has not been seen for a very long time",
+    "caption": "scientists believe it was once common.\n\nBalance = tax revenue − government spending and transfers. Positive is a surplus, negative is a deficit.\n\nDoes a booming economy push the budget toward surplus or deficit?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N057-1.jpg"
+    ],
+    "alt_text": [
+      "Title: this has not been seen for a very long time. Meme poster: MISSING, Budget Surplus. Looks like: taxes bigger than spending. Natural habitat: booms, old photographs. If found: do not mention it near politicians. a budget surplus: tax revenue is greater than government spending. It lets the government pay down debt."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 72,
+    "planned_date": "2027-01-01",
+    "block": "evening"
+  },
+  {
+    "id": "N058",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "4",
+    "concept": "discount rate",
+    "format": "email",
+    "hook": "a bank had to ask the Fed for money",
+    "caption": "we've all sent this email to a parent.\n\nThe discount rate is one of the Fed's administered rates, along with interest on reserves.\n\nIs the discount rate paid by banks or paid to banks?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N058-1.jpg"
+    ],
+    "alt_text": [
+      "Title: a bank had to ask the Fed for money. Meme email from Small Bank to The Fed. Subject: hey :) so. Hi, Hope you’re well. Funny week over here. Could we borrow $40 million until tomorrow? We’ll pay the discount rate. Please don’t tell the other banks. We already saw them in your waiting room. the discount rate is what the central bank charges banks that borrow from it. Raising it makes borrowing less attractive."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 73,
+    "planned_date": "2027-01-01",
+    "block": "evening"
+  },
+  {
+    "id": "N059",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "1",
+    "concept": "factors of production",
+    "format": "dating profile",
+    "hook": "entrepreneurship is looking for land, labor and capital",
+    "caption": "he has a vision. he needs you to have everything else.\n\nLand earns rent, labor earns wages, capital earns interest and entrepreneurship earns profit. Capital means tools and machines, not cash.\n\nIs a pizza oven land, labor or capital?\n\n#apmicro #apecon #econmemes #microeconomics",
+    "images": [
+      "images/N059-1.jpg"
+    ],
+    "alt_text": [
+      "Title: entrepreneurship is looking for land, labor and capital. Meme dating profile for Entrepreneurship, has 14 ideas and 0 chairs. About me: I bring the vision. I’m looking for: Land, labor and capital. I have none of these. My red flag: I call it “our” risk. the four factors of production: land, labor, capital and entrepreneurship. Money isn’t one of them."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 74,
+    "planned_date": "2027-01-01",
+    "block": "evening"
+  },
+  {
+    "id": "N060",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "2",
+    "concept": "expenditure approach C + I + G + NX",
+    "format": "receipt",
+    "hook": "GDP, itemized",
+    "caption": "net exports ruined the party again.\n\nAdd consumption, investment, government purchases and exports, then subtract imports. 14 + 4 + 3 − 1 = 20.\n\nC = 14, I = 4, G = 3, exports = 2, imports = 3. Does it still equal 20?\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "images": [
+      "images/N060-1.jpg"
+    ],
+    "alt_text": [
+      "Title: GDP, itemized. Meme receipt from THE ECONOMY, annual statement, in trillions. C: snacks, mostly 14; I: machines 4; G: roads and forms 3; NX: don’t ask -1. Total: GDP = 20. no refunds used goods not accepted. GDP = C + I + G + NX. Imports are subtracted because C, I and G already include foreign goods."
+    ],
+    "status": "approved",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 75,
+    "planned_date": "2027-01-01",
+    "block": "evening"
   }
 ]

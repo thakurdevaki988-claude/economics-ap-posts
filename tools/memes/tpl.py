@@ -98,7 +98,7 @@ def pie(m):
         lg+=f'<div style="display:flex;gap:20px;align-items:center"><span style="width:44px;height:44px;background:{c};border:5px solid {INK};flex:none"></span><span>{rich(n)}</span></div>'
     return page(m,pick(m,['yellow','blue','cream']),m['title'],f'<div style="padding:0 56px;display:flex;flex-direction:column;align-items:center;gap:28px"><svg width="470" height="470" viewBox="-310 -310 620 620">{o}</svg><div style="display:flex;flex-direction:column;gap:14px;font-size:41px;line-height:1.12;font-weight:700;align-self:stretch">{lg}</div></div>',zoom=1.12)
 def weather(m):
-    d=m['d'];r=''.join(f'<div style="display:flex;align-items:center;gap:28px;background:#ffffff;border-radius:26px;padding:6px 30px;color:{INK}">{svgguy(p,118)}<div style="width:170px;font-size:37px;font-weight:800;flex:none">{esc(a)}</div><div style="font-size:37px;line-height:1.14;font-weight:500">{rich(t)}</div></div>' for a,p,t in d['days'])
+    d=m['d'];r=''.join(f'<div style="display:flex;align-items:center;gap:28px;background:#ffffff;border-radius:26px;padding:6px 30px;color:{INK}">{svgguy(p,118)}<div style="width:{max(170,max(len(q[0]) for q in d['days'])*21+6)}px;font-size:37px;font-weight:800;flex:none">{esc(a)}</div><div style="font-size:37px;line-height:1.14;font-weight:500">{rich(t)}</div></div>' for a,p,t in d['days'])
     return page(m,pick(m,['blue','teal']),m['title'],f'<div style="padding:0 56px;display:flex;flex-direction:column;gap:16px">{r}</div>',label='Forecast',zoom=1.15).replace('background:#f3f6fb','background:#a9cdf5').replace('background:#d5f3f1','background:#a9cdf5')
 def duo(m):
     d=m['d'];c=pick(m,[('#dbe6ff','#ffd9c2'),('#d9f2dc','#e6dcff'),('#fff0b8','#f9cfdb')])
