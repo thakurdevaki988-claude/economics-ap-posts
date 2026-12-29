@@ -1,0 +1,307 @@
+[
+  {
+    "id": "1A",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "3",
+    "concept": "price taker, perfectly elastic demand",
+    "format": "group chat",
+    "hook": "perfectly competitive firm raises its price by 1 cent",
+    "caption": "he raised the price by ONE cent and lost 1,204 friends.\n\nIn perfect competition every farm sells the same wheat, so buyers just go next door. That is why one firm's demand curve is flat: D = MR = AR = P.\n\nSwipe for the graph, then try the question on slide 3. Which letter, and why?\n\n.\n.\n.\nAnswer: B. MR is $5 and MC is $4, so the next bushel adds more to revenue than to cost. Price is also above AVC, so the farm stays open.\n\n#apmicro #apecon #microeconomics #economics",
+    "images": [
+      "images/1A-1.jpg",
+      "images/1A-2.jpg",
+      "images/1A-3.jpg"
+    ],
+    "alt_text": [
+      "Meme. Title: perfectly competitive firm raises its price by 1 cent. In a chat with 1,204 wheat buyers, the firm says wheat is $5.01 now and every buyer leaves. The firm replies: guys?? it's ONE cent.",
+      "Two graphs. Wheat market: supply and demand cross at $5 and quantity Qe. One wheat farm: a flat demand curve at $5 labeled D = MR, crossed by rising marginal cost at quantity q*. A dashed line above it reads $5.01: sells 0.",
+      "Practice question. A perfectly competitive wheat farm sells at $5 and produces 100 bushels, where marginal cost is $4 and rising and average variable cost is $3. To maximize profit it should: A raise its price to $5.01, B produce more than 100 bushels, C produce fewer than 100 bushels, D shut down in the short run."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 1
+  },
+  {
+    "id": "4A",
+    "date": null,
+    "course": "AP Micro and AP Macro",
+    "unit": "FRQ",
+    "concept": "labeling graphs",
+    "format": "graded FRQ",
+    "hook": "me: spends 9 minutes on the corn",
+    "caption": "10/10 corn. 0/1 graph.\n\nWhen an FRQ says \"correctly labeled\", label both axes, both curves, and the equilibrium price and quantity. An unlabeled graph can cost you a point you already knew how to earn.\n\nWhat label do you always forget?\n\n#apmicro #apmacro #apecon #frq",
+    "images": [
+      "images/4A-1.jpg"
+    ],
+    "alt_text": [
+      "Meme of a graded exam answer. Asked for a correctly labeled graph of the corn market, a student drew two crossing lines with a detailed smiling corn cob and no labels. Red pen: what is this axis? and this one?? nice corn. Score 0 out of 1."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 2
+  },
+  {
+    "id": "3B",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "4",
+    "concept": "oligopoly, incentive to cheat on a cartel",
+    "format": "dating profile",
+    "hook": "if market structures had dating profiles",
+    "caption": "swipe left. he already told his rivals about you.\n\nOligopoly means a few firms that watch each other. Colluding makes the most money together, but in the classic payoff matrix each firm does better by cheating, so cartels tend to fall apart.\n\nWhich market structure should get a profile next?\n\n#apmicro #apecon #microeconomics #economics",
+    "images": [
+      "images/3B-1.jpg"
+    ],
+    "alt_text": [
+      "Meme dating profile for Oligopoly, 3 rivals watching, with four identical figures in ties side-eyeing each other. About me: I'll reply once I see what my rivals reply. Looking for: a cartel, nothing in writing. Red flag: I cheat on every agreement, it's my dominant strategy."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 3
+  },
+  {
+    "id": "1C",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "4",
+    "concept": "contractionary monetary policy",
+    "format": "group chat",
+    "hook": "the Fed joins the group chat to “cool things down”",
+    "caption": "nobody invited unemployment and yet.\n\nHigher interest rates make borrowing expensive, so investment and consumption drop and AD shifts left. Inflation eases, but in the short run output falls and unemployment rises.\n\nWhat happens to bond prices when interest rates go up?\n\n#apmacro #apecon #macroeconomics #economics",
+    "images": [
+      "images/1C-1.jpg"
+    ],
+    "alt_text": [
+      "Meme group chat called macro besties. The Fed: raising interest rates, love u all. Investment left the chat. Consumers: there goes the new car. Unemployment joined the chat: heyyy did i miss anything. Inflation: ok ok i'll calm down."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 4
+  },
+  {
+    "id": "2A",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "non-binding price ceiling",
+    "format": "curve has feelings",
+    "hook": "government: “we set a price ceiling to protect you”",
+    "caption": "the ceiling is there. emotionally it is not.\n\nA price ceiling only matters if it is below equilibrium. Set it at $50 when the market is at $20 and nothing changes.\n\nQuick one: what would a $10 ceiling cause here, a shortage or a surplus?\n\n#apmicro #apecon #microeconomics #economics",
+    "images": [
+      "images/2A-1.jpg"
+    ],
+    "alt_text": [
+      "Supply and demand graph with equilibrium at $20 and quantity Qe. A price ceiling is drawn far above it at $50. A yellow face in sunglasses at equilibrium asks: is the ceiling in the room with us?"
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 5
+  },
+  {
+    "id": "4B",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "4",
+    "concept": "real versus nominal interest rate",
+    "format": "graded FRQ",
+    "hook": "when the answer is right but feels illegal",
+    "caption": "negative interest and full credit.\n\nReal interest rate = nominal rate minus expected inflation. 5% - 7% = -2%. The lender gets paid back, but that money buys less than before.\n\nIf the nominal rate is 6% and the real rate is 4%, what is expected inflation?\n\n#apmacro #apecon #macroeconomics #economics",
+    "images": [
+      "images/4B-1.jpg"
+    ],
+    "alt_text": [
+      "Meme of a graded exam answer. Nominal rate 5%, expected inflation 7%. The student writes 5% minus 7% equals negative 2%, then: negative two?? so the bank is losing money by lending it to ME?? pls tell me where this bank is. Score 1 out of 1. Grader: i also want to know."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 6
+  },
+  {
+    "id": "5C",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "3",
+    "concept": "negative supply shock, stagflation",
+    "format": "patch notes",
+    "hook": "oil prices doubled overnight",
+    "caption": "worst update since launch.\n\nWhen input costs jump, SRAS shifts left. The price level goes up while real GDP goes down. That combo is stagflation, and pushing AD either way fixes one problem and makes the other worse.\n\nIf the government only cared about unemployment, which way should it shift AD?\n\n#apmacro #apecon #macroeconomics #economics",
+    "images": [
+      "images/5C-1.jpg"
+    ],
+    "alt_text": [
+      "Meme written as game patch notes: oil prices doubled overnight. Buffed: input costs, price level, unemployment. Nerfed: SRAS, real GDP, morale. Known bug: fix inflation, unemployment gets worse; fix unemployment, inflation gets worse."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 7
+  },
+  {
+    "id": "1B",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "change in quantity demanded versus change in demand",
+    "format": "group chat",
+    "hook": "price texting quantity demanded",
+    "caption": "most toxic inverse relationship in econ.\n\nWhen a good's own price changes, you move along the demand curve. Demand only shifts when something else changes, like income, tastes or the price of a related good.\n\nThe price of pizza falls. Does demand for pizza increase?\n\n#apmicro #apecon #microeconomics #economics",
+    "images": [
+      "images/1B-1.jpg"
+    ],
+    "alt_text": [
+      "Meme chat between price and quantity demanded. Price: i went up a little. Quantity demanded: ok then im going down. Price: wait i'm on sale now. Reply: omg hiiii, moving along the curve to you rn. Price: aww you shifted for me? Reply: no. never say that again."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 8
+  },
+  {
+    "id": "2C",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "3",
+    "concept": "recessionary gap and long-run self-adjustment",
+    "format": "curve has feelings",
+    "hook": "“don’t worry, the economy will self-correct in the long run”",
+    "caption": "any day now.\n\nIn a recessionary gap, output is below full employment. With no policy, nominal wages eventually fall, SRAS shifts right and output gets back to Yf.\n\nAfter that adjustment, is the price level higher or lower than PL1?\n\n#apmacro #apecon #macroeconomics #economics",
+    "images": [
+      "images/2C-1.jpg"
+    ],
+    "alt_text": [
+      "AD-AS graph with a recessionary gap: AD and SRAS cross at output Y1 and price level PL1, left of the vertical LRAS at Yf. A tired yellow face at the short-run equilibrium says: so like... when is the long run."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 9
+  },
+  {
+    "id": "3A",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "4",
+    "concept": "monopoly pricing and deadweight loss",
+    "format": "dating profile",
+    "hook": "monopoly made a dating profile",
+    "caption": "0 competitors nearby and it shows.\n\nA monopolist picks the quantity where MR = MC, then goes up to the demand curve for the price. So P > MC, and some trades that should happen never do.\n\nWhy is MR below demand for a single-price monopolist?\n\n#apmicro #apecon #microeconomics #economics",
+    "images": [
+      "images/3A-1.jpg"
+    ],
+    "alt_text": [
+      "Meme dating profile for Monopoly, 0 competitors nearby, pictured as a smug lone lighthouse. About me: no close substitutes, you'll be back. Looking for: the quantity where MR = MC, then the highest price you'll pay for it. Red flag: deadweight loss follows me everywhere."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 10
+  },
+  {
+    "id": "5B",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "3",
+    "concept": "contractionary fiscal policy",
+    "format": "patch notes",
+    "hook": "taxes up, spending down",
+    "caption": "nobody asked for this update.\n\nHigher taxes and lower government spending shift AD left. The price level and real GDP fall, and unemployment rises in the short run.\n\nThe MPC is 0.8 and government spending falls by $10 billion. What is the maximum drop in real GDP?\n\n#apmacro #apecon #macroeconomics #economics",
+    "images": [
+      "images/5B-1.jpg"
+    ],
+    "alt_text": [
+      "Meme written as game patch notes: taxes up, spending down. Buffed: taxes, budget balance, your anger. Nerfed: your paycheck, consumption, aggregate demand. Known bug: fixed inflation, broke jobs."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 11
+  },
+  {
+    "id": "4C",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "3",
+    "concept": "explaining profit maximization with marginal analysis",
+    "format": "graded FRQ",
+    "hook": "FRQ: “explain.” me:",
+    "caption": "restating the rule louder is not an explanation.\n\nIf the question asks about one more unit, compare that unit's MR and MC. Unit 41 adds more to cost than to revenue, so profit falls.\n\nYour turn: explain in one sentence why the firm should not stop at unit 30.\n\n#apmicro #apecon #microeconomics #economics",
+    "images": [
+      "images/4C-1.jpg"
+    ],
+    "alt_text": [
+      "Meme of a graded exam answer. Part a: 40 units, where MR = MC, one point. Part b asks why making the 41st unit lowers profit. The student writes: because MR = MC and MC = MR and my teacher said so with a lot of confidence. Zero points. Grader: that's not a reason, that's an echo."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 12
+  },
+  {
+    "id": "2B",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "2",
+    "concept": "tax and deadweight loss",
+    "format": "curve has feelings",
+    "hook": "buyers + sellers: paid the tax. government: got the tax. this triangle:",
+    "caption": "a moment of silence for the triangle.\n\nA per-unit tax pushes quantity below the efficient level. The rectangle goes to the government. The triangle is trades that no longer happen, so nobody gets it.\n\nIf demand were perfectly inelastic, how big would the triangle be?\n\n#apmicro #apecon #microeconomics #economics",
+    "images": [
+      "images/2B-1.jpg"
+    ],
+    "alt_text": [
+      "Supply and demand graph with a tax: buyers pay Pb, sellers receive Ps, quantity falls from Qe to Qt. The rectangle is tax revenue. The deadweight loss triangle has a crying face and says: nobody got me. i'm just gone."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 13
+  },
+  {
+    "id": "3C",
+    "date": null,
+    "course": "AP Micro",
+    "unit": "4",
+    "concept": "monopolistic competition in the long run",
+    "format": "dating profile",
+    "hook": "“i’m not like other coffee shops”",
+    "caption": "says the fourth coffee shop on this street.\n\nIn monopolistic competition products are a little different but entry is easy, so long-run economic profit is zero and each firm makes less than the ATC-minimizing quantity.\n\nWhat else is sold in a market like this? Name one.\n\n#apmicro #apecon #microeconomics #economics",
+    "images": [
+      "images/3C-1.jpg"
+    ],
+    "alt_text": [
+      "Meme dating profile for Monopolistic Competition, hundreds nearby, pictured as a coffee cup next to nearly identical cups. About me: just like the others, but my logo is different. Looking for: short-run profit, I know it won't last. Red flag: excess capacity, never once reached minimum ATC."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 14
+  },
+  {
+    "id": "5A",
+    "date": null,
+    "course": "AP Macro",
+    "unit": "4",
+    "concept": "expansionary monetary policy",
+    "format": "patch notes",
+    "hook": "the Fed made loans cheap",
+    "caption": "patch 4.1: everyone gets a loan.\n\nLower interest rates raise investment and consumption, so AD shifts right. Real GDP and the price level rise, unemployment falls, and the dollar usually depreciates.\n\nWhat does a cheaper dollar do to US net exports?\n\n#apmacro #apecon #macroeconomics #economics",
+    "images": [
+      "images/5A-1.jpg"
+    ],
+    "alt_text": [
+      "Meme written as game patch notes: the Fed made loans cheap. Buffed: investment, aggregate demand, real GDP. Nerfed: interest rates, unemployment, the dollar. Known bug: prices went up with everything else."
+    ],
+    "status": "draft",
+    "published_time": null,
+    "instagram_link": null,
+    "queue_order": 15,
+    "not_before": "10 days after 1C is published (same concept: monetary policy)"
+  }
+]
