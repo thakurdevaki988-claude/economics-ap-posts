@@ -3,5 +3,9 @@
   "start_date": "2026-12-30",
   "timezone": "America/New_York",
   "daily_adjustment": 0,
-  "dropped_formats": []
+  "dropped_formats": [],
+  "special_days": {
+    "2026-12-30": 7,
+    "2026-12-31": 7
+  }
 }
