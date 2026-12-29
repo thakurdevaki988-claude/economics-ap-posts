@@ -1,7 +1,7 @@
 [
   {
     "id": "1A",
-    "date": null,
+    "date": "2026-12-29",
     "course": "AP Micro",
     "unit": "3",
     "concept": "price taker, perfectly elastic demand",
@@ -18,10 +18,11 @@
       "Two graphs. Wheat market: supply and demand cross at $5 and quantity Qe. One wheat farm: a flat demand curve at $5 labeled D = MR, crossed by rising marginal cost at quantity q*. A dashed line above it reads $5.01: sells 0.",
       "Practice question. A perfectly competitive wheat farm sells at $5 and produces 100 bushels, where marginal cost is $4 and rising and average variable cost is $3. To maximize profit it should: A raise its price to $5.01, B produce more than 100 bushels, C produce fewer than 100 bushels, D shut down in the short run."
     ],
-    "status": "draft",
-    "published_time": null,
-    "instagram_link": null,
-    "queue_order": 1
+    "status": "published",
+    "published_time": "2026-12-29T19:54:27Z",
+    "instagram_link": "https://www.instagram.com/p/Dhi4BPcjlux/",
+    "queue_order": 1,
+    "media_id": "17981872517938012"
   },
   {
     "id": "4A",
