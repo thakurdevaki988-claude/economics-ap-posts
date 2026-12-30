@@ -4776,7 +4776,7 @@
   },
   {
     "id": "N004",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Macro",
     "unit": "exam tips",
     "concept": "exam: macro graph recall",
@@ -4789,12 +4789,13 @@
     "alt_text": [
       "Title: searches from the night before the macro exam. Meme search bar with suggestions: how many graphs are in macro; how many graphs is too many graphs; how many graphs can one person take; how many graphs have an LR in the name; how many graphs if i draw them small. know the four that show up most: AD-AS, money or reserve market, loanable funds and foreign exchange, plus the Phillips curve."
     ],
-    "status": "approved",
-    "published_time": null,
+    "status": "published",
+    "published_time": "2026-12-30T13:42:47Z",
     "instagram_link": null,
     "queue_order": 19,
     "planned_date": "2026-12-30",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18143982703745340"
   },
   {
     "id": "N005",
