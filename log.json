@@ -4891,7 +4891,7 @@
   },
   {
     "id": "N009",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Macro",
     "unit": "2",
     "concept": "investment in macro versus buying stocks",
@@ -4904,12 +4904,13 @@
     "alt_text": [
       "Title: your uncle says he is “investing”. Meme chat with uncle (has a vest and a chart). uncle: just invested $500 :) / You: in what / uncle: stocks / You: that’s not investment / uncle: excuse me / You: did you buy a machine? a factory? a house? / uncle: .i bought a vest / You: that’s consumption. in macro, investment means new capital, homes and inventories. Buying stocks only moves ownership."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-30T17:42:21Z",
+    "instagram_link": "https://www.instagram.com/p/DhlNsBSiF1c/",
     "queue_order": 24,
     "planned_date": "2026-12-30",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18191120353442549"
   },
   {
     "id": "N010",
