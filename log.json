@@ -4799,7 +4799,7 @@
   },
   {
     "id": "N005",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Micro",
     "unit": "4",
     "concept": "allocative efficiency P = MC",
@@ -4812,12 +4812,13 @@
     "alt_text": [
       "Title: is this market producing the right amount? Meme medical chart. Patient: A Monopoly, P = $12, MC = $7. Symptoms: makes too little, charges too much. Test: P is greater than MC. Patient says: “i feel great actually”. Diagnosis: allocatively inefficient. allocative efficiency is where P = MC: the last unit is worth exactly what it costs to make."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-30T14:12:13Z",
+    "instagram_link": "https://www.instagram.com/p/Dhk1o5liNmn/",
     "queue_order": 20,
     "planned_date": "2026-12-30",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18216841507365409"
   },
   {
     "id": "N006",
