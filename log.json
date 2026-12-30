@@ -4960,7 +4960,7 @@
   },
   {
     "id": "N012",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Micro",
     "unit": "3",
     "concept": "gains from specialization",
@@ -4973,12 +4973,13 @@
     "alt_text": [
       "Title: sandwich shop where everyone does everything. Meme star reviews of The Sandwich Shop (before and after giving people one job). 1 of 5 from before: one man, all jobs: he cut bread, took money and cried on both; 4 of 5 from after: three people, one job each: i blinked and had lunch; 5 of 5 from dave, lettuce: i AM the lettuce. specialization raises marginal product at first: workers stop switching tasks and get faster at one."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-30T19:12:08Z",
+    "instagram_link": "https://www.instagram.com/p/DhlX9yFCCqX/",
     "queue_order": 27,
     "planned_date": "2026-12-30",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "17974821818964108"
   },
   {
     "id": "N013",
