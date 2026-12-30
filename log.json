@@ -4822,7 +4822,7 @@
   },
   {
     "id": "N006",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Macro",
     "unit": "4",
     "concept": "interest-sensitive spending, investment demand",
@@ -4835,12 +4835,13 @@
     "alt_text": [
       "Title: every business dream has a maximum interest rate. Meme graph with a yellow face. Vertical axis: Real interest rate. Horizontal axis: Investment. Labels: bars or line. The face says: at 9% i sell lemonade at a table; at 2% i AM lemonade. a lower real interest rate raises the quantity of investment, because more projects become worth it."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-30T14:42:04Z",
+    "instagram_link": "https://www.instagram.com/p/Dhk5EI3DEIY/",
     "queue_order": 21,
     "planned_date": "2026-12-30",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18147966073722488"
   },
   {
     "id": "N007",
