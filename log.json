@@ -4983,7 +4983,7 @@
   },
   {
     "id": "N013",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Macro",
     "unit": "2",
     "concept": "deflation",
@@ -4996,12 +4996,13 @@
     "alt_text": [
       "Title: prices kept falling and nobody bought anything. Meme tombstone at night. R.I.P. The Sofa Store, grand opening – 60% off. “i’ll wait, it’ll be cheaper tomorrow” said everyone. deflation: the price level falls. People delay spending and debts get heavier in real terms."
     ],
-    "status": "approved",
-    "published_time": null,
+    "status": "published",
+    "published_time": "2026-12-30T19:42:34Z",
     "instagram_link": null,
     "queue_order": 28,
     "planned_date": "2026-12-30",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18108284282642989"
   },
   {
     "id": "N014",
