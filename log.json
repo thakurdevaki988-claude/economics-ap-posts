@@ -4845,7 +4845,7 @@
   },
   {
     "id": "N007",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Micro",
     "unit": "3",
     "concept": "firm short-run supply curve",
@@ -4858,12 +4858,13 @@
     "alt_text": [
       "Title: the firm’s supply curve was MC all along. Meme court case, The People v. Supply Curve. Accusation: “you’re just MC in a hat”. Supply: “only above AVC”. Evidence: seen at P = MC every single time. Verdict: same guy. hat confiscated. a competitive firm’s short-run supply curve is its MC curve above minimum AVC. Below that it supplies zero."
     ],
-    "status": "approved",
-    "published_time": null,
+    "status": "published",
+    "published_time": "2026-12-30T15:12:13Z",
     "instagram_link": null,
     "queue_order": 22,
     "planned_date": "2026-12-30",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18112575059529069"
   },
   {
     "id": "N008",
