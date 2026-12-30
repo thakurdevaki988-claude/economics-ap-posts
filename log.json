@@ -5006,7 +5006,7 @@
   },
   {
     "id": "N014",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Micro",
     "unit": "2",
     "concept": "market equilibrium",
@@ -5019,12 +5019,13 @@
     "alt_text": [
       "Title: supply and demand finally agree on something. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Quantity. Labels: S, D. The face says: she wants $5. he wants $50.; it’s $20. go home. at equilibrium quantity supplied equals quantity demanded. Above it there’s a surplus, below it a shortage."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-30T23:42:17Z",
+    "instagram_link": "https://www.instagram.com/p/Dhl24kyjQ-N/",
     "queue_order": 29,
     "planned_date": "2026-12-30",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "17991859970892342"
   },
   {
     "id": "N015",
