@@ -5318,16 +5318,17 @@
     "alt_text": [
       "Title: AD left and took the jobs with it. Meme graph with a yellow face. Vertical axis: Price level. Horizontal axis: Real GDP. Labels: LRAS, SRAS, AD1, AD2, Yf. The face says: everyone decided to save money. on me. AD shifts left: real GDP falls below Yf, the price level falls and cyclical unemployment rises."
     ],
-    "status": "approved",
+    "status": "rejected",
     "published_time": null,
     "instagram_link": null,
     "queue_order": 42,
     "planned_date": "2026-12-31",
-    "block": "morning"
+    "block": "morning",
+    "note": "Caption says \"between Y1 and Yf\", but the graph labels the new output Y2. Fix: change Y1 to Y2 in the caption."
   },
   {
     "id": "N028",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Macro",
     "unit": "4",
     "concept": "stocks versus bonds",
@@ -5340,12 +5341,13 @@
     "alt_text": [
       "Title: a stock and a bond at the same funeral. Meme chat with remembering SofaCorp (stock and bond, creditors’ row). stock: we were owners. we had dreams / bond: i lent him money. where’s my money / stock: have some respect / bond: it says here i go first / lawyer: he goes first / stock: what’s left for me / lawyer: a chair. a stock is ownership. A bond is a loan. If the company does badly, bondholders get paid first."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T15:12:12Z",
+    "instagram_link": "https://www.instagram.com/p/DhnhTcMjtOw/",
     "queue_order": 43,
     "planned_date": "2026-12-31",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "17922902694261135"
   },
   {
     "id": "N029",
