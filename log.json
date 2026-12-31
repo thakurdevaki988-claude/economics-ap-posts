@@ -5311,20 +5311,19 @@
     "concept": "recession from a fall in AD",
     "format": "curve has feelings",
     "hook": "AD left and took the jobs with it",
-    "caption": "she only moved a little. 2 million people noticed.\n\nIn the short run, less spending means less output and fewer jobs. The distance between Y1 and Yf is a recessionary gap.\n\nName one event that could cause this shift.\n\n#apmacro #apecon #econmemes #macroeconomics",
+    "caption": "she only moved a little. 2 million people noticed.\n\nIn the short run, less spending means less output and fewer jobs. The distance between Y2 and Yf is a recessionary gap.\n\nName one event that could cause this shift.\n\n#apmacro #apecon #econmemes #macroeconomics",
     "images": [
       "images/N027-1.jpg"
     ],
     "alt_text": [
       "Title: AD left and took the jobs with it. Meme graph with a yellow face. Vertical axis: Price level. Horizontal axis: Real GDP. Labels: LRAS, SRAS, AD1, AD2, Yf. The face says: everyone decided to save money. on me. AD shifts left: real GDP falls below Yf, the price level falls and cyclical unemployment rises."
     ],
-    "status": "rejected",
+    "status": "approved",
     "published_time": null,
     "instagram_link": null,
     "queue_order": 42,
     "planned_date": "2026-12-31",
-    "block": "morning",
-    "note": "Caption says \"between Y1 and Yf\", but the graph labels the new output Y2. Fix: change Y1 to Y2 in the caption."
+    "block": "morning"
   },
   {
     "id": "N028",
