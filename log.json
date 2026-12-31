@@ -5420,7 +5420,7 @@
   },
   {
     "id": "N032",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "2",
     "concept": "quotas",
@@ -5433,12 +5433,13 @@
     "alt_text": [
       "Title: the government limited how many you can sell. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Taxi rides. Labels: S, D, quota, Qe, Qq. The face says: we were 140 rides. we had plans. a quota below equilibrium cuts quantity, raises the price buyers pay and creates deadweight loss."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T19:11:55Z",
+    "instagram_link": "https://www.instagram.com/p/Dhn8vmrjHSb/",
     "queue_order": 47,
     "planned_date": "2026-12-31",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18126084760985697"
   },
   {
     "id": "N033",
