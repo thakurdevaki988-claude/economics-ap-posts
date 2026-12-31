@@ -5374,7 +5374,7 @@
   },
   {
     "id": "N030",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Macro",
     "unit": "5",
     "concept": "infrastructure and R&D policy",
@@ -5387,12 +5387,13 @@
     "alt_text": [
       "Title: the government shipped a railroad. Meme written as game patch notes. Buffed: Productivity, LRAS, eventually, Train selfies. Nerfed: Travel time, Transport costs, The old bus company. Known bug: Track 4 ends in a field. The field is very productive now. Dev comment: only 11 years late. a new record. public spending on infrastructure, research and education can raise productivity and shift LRAS right."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T18:12:06Z",
+    "instagram_link": "https://www.instagram.com/p/Dhn15OyjveM/",
     "queue_order": 45,
     "planned_date": "2026-12-31",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18030996776942107"
   },
   {
     "id": "N031",
