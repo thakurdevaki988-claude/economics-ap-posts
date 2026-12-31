@@ -5121,7 +5121,7 @@
   },
   {
     "id": "N019",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Macro",
     "unit": "2",
     "concept": "income approach to GDP",
@@ -5134,12 +5134,13 @@
     "alt_text": [
       "Title: two accountants, one GDP. Meme with two characters. Counts what you spent: “$20 trillion.” Counts what you earned: “$20 trillion. i did it first.” expenditure approach: add all spending. Income approach: add wages, rent, interest and profit. Same answer."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T02:12:17Z",
+    "instagram_link": "https://www.instagram.com/p/DhmIC9-iD0Q/",
     "queue_order": 34,
     "planned_date": "2026-12-30",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "18192732991370545"
   },
   {
     "id": "N020",
