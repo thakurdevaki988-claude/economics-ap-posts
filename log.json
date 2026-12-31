@@ -5259,7 +5259,7 @@
   },
   {
     "id": "N025",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Macro",
     "unit": "2",
     "concept": "disinflation versus deflation",
@@ -5272,12 +5272,13 @@
     "alt_text": [
       "Title: inflation fell. did prices? Meme multiple choice. Inflation falls from 8% to 3%. The price level is: A: falling, finally. B: still rising, just slower. C: back to 2015. D: sorry. my wallet: A?? please say A. B. Inflation fell from 8% to 3%, but it’s still positive, so prices rise more slowly. That’s disinflation."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T14:12:03Z",
+    "instagram_link": "https://www.instagram.com/p/DhnabLLjH7Y/",
     "queue_order": 40,
     "planned_date": "2026-12-31",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18088343033720514"
   },
   {
     "id": "N026",
