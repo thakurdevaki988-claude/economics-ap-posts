@@ -5236,7 +5236,7 @@
   },
   {
     "id": "N024",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Macro",
     "unit": "5",
     "concept": "policy mix: fiscal and monetary together",
@@ -5249,12 +5249,13 @@
     "alt_text": [
       "Title: congress and the Fed, driving one car. Meme with two characters. Congress: “i’m braking.” The Fed: “i’m on the gas. where are we going”. contractionary fiscal + expansionary monetary policy: interest rates fall for sure, but the effect on output is unclear."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T13:42:21Z",
+    "instagram_link": "https://www.instagram.com/p/DhnXBRQCNj7/",
     "queue_order": 39,
     "planned_date": "2026-12-31",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18031315550933593"
   },
   {
     "id": "N025",
