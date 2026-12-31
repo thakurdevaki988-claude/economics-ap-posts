@@ -5351,7 +5351,7 @@
   },
   {
     "id": "N029",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "4",
     "concept": "regulating a monopoly",
@@ -5364,12 +5364,13 @@
     "alt_text": [
       "Title: the regulator has entered the monopoly’s phone. Meme phone lock screen, 8:00, the last good morning. REGULATOR: hi. your new price is P = MC.; MONOPOLY: that’s below my ATC. i’ll lose money; REGULATOR: fine. P = ATC. zero economic profit.; YACHT: what does zero mean for us. a price cap at P = MC gives the efficient quantity. For a natural monopoly it causes losses, so many use P = ATC."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T17:42:09Z",
+    "instagram_link": "https://www.instagram.com/p/DhnyeFDjhSd/",
     "queue_order": 44,
     "planned_date": "2026-12-31",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18206816998385379"
   },
   {
     "id": "N030",
