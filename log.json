@@ -5029,7 +5029,7 @@
   },
   {
     "id": "N015",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Macro",
     "unit": "2",
     "concept": "menu costs and shoe-leather costs",
@@ -5042,12 +5042,13 @@
     "alt_text": [
       "Title: the menu changed three times during lunch. Meme phone lock screen, 12:42, café, high inflation, table 6. MENU v3: soup is now $14; MENU v2: soup is now $11; MENU v1: welcome! soup is $9 today :); PRINTER: i’m begging you. inflation has real costs: menu costs of changing prices and shoe-leather costs of avoiding cash."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T00:12:19Z",
+    "instagram_link": "https://www.instagram.com/p/Dhl6T-xiFBX/",
     "queue_order": 30,
     "planned_date": "2026-12-30",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "17916325476306711"
   },
   {
     "id": "N016",
