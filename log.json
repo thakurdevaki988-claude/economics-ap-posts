@@ -5282,7 +5282,7 @@
   },
   {
     "id": "N026",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "exam tips",
     "concept": "exam: process of elimination",
@@ -5295,12 +5295,13 @@
     "alt_text": [
       "Title: how i choose between B and C. Meme pie chart: economics 15%; “there were already three Bs” 35%; C looks confident 30%; panic with a pencil 20%. cross out what is clearly wrong first. With two options left, even a pure guess is 50/50."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T14:42:17Z",
+    "instagram_link": "https://www.instagram.com/p/Dhnd38kiCcM/",
     "queue_order": 41,
     "planned_date": "2026-12-31",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18102056963242984"
   },
   {
     "id": "N027",
