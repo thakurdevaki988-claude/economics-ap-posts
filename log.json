@@ -5052,7 +5052,7 @@
   },
   {
     "id": "N016",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Macro",
     "unit": "6",
     "concept": "currency depreciation",
@@ -5065,12 +5065,13 @@
     "alt_text": [
       "Title: our currency before the vacation vs. after. Meme tombstone at night. R.I.P. Our Exchange Rate, strong – airport. beloved by tourists. left us at the currency desk. a currency depreciates when its supply rises or demand falls. Imports and trips abroad cost more, exports get cheaper."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T00:42:15Z",
+    "instagram_link": "https://www.instagram.com/p/Dhl9wFMDKAe/",
     "queue_order": 31,
     "planned_date": "2026-12-30",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "17978540181017326"
   },
   {
     "id": "N017",
