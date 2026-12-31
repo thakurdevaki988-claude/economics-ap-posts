@@ -5397,7 +5397,7 @@
   },
   {
     "id": "N031",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "6",
     "concept": "socially optimal quantity MSB = MSC",
@@ -5410,12 +5410,13 @@
     "alt_text": [
       "Title: how much pollution is the right amount? Meme multiple choice. The socially optimal amount of output for a factory that pollutes is where: A: pollution is zero. B: the factory feels good about itself. C: MSB = MSC. D: the fish stop calling. the factory: B. i feel amazing. C. The efficient level is where MSB = MSC. Usually that’s not zero, because getting to zero costs a lot too."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T18:42:28Z",
+    "instagram_link": "https://www.instagram.com/p/Dhn5XpHDOdw/",
     "queue_order": 46,
     "planned_date": "2026-12-31",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18382596115210987"
   },
   {
     "id": "N032",
