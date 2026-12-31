@@ -5213,7 +5213,7 @@
   },
   {
     "id": "N023",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "5",
     "concept": "labor supply shifters",
@@ -5226,12 +5226,13 @@
     "alt_text": [
       "Title: everyone learned to code at the same time. Meme graph with a yellow face. Vertical axis: Wage. Horizontal axis: Coders. Labels: SL1, SL2, DL. The face says: you too? you TOO?? more workers with the skill shifts labor supply right: employment rises and the wage falls."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T13:11:56Z",
+    "instagram_link": "https://www.instagram.com/p/DhnTitcjhIQ/",
     "queue_order": 38,
     "planned_date": "2026-12-31",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18107284202454330"
   },
   {
     "id": "N024",
