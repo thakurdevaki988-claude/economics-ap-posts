@@ -5075,7 +5075,7 @@
   },
   {
     "id": "N017",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Micro",
     "unit": "1",
     "concept": "marginal analysis MB = MC",
@@ -5088,12 +5088,13 @@
     "alt_text": [
       "Title: the bill for “five more minutes”. Meme receipt from SNOOZE BUTTON, each unit: 5 minutes. snooze 1 worth it; snooze 2 worth it; snooze 3 breakfast; snooze 4 the bus; snooze 5 your grade. Total: should’ve been 2. MB = MC was right there. do more only while marginal benefit is at least marginal cost. The best amount is where they are equal."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T01:12:17Z",
+    "instagram_link": "https://www.instagram.com/p/DhmBLTPCPpZ/",
     "queue_order": 32,
     "planned_date": "2026-12-30",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "18044418848895883"
   },
   {
     "id": "N018",
