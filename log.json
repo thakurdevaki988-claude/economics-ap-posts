@@ -5098,7 +5098,7 @@
   },
   {
     "id": "N018",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Micro",
     "unit": "2",
     "concept": "income elasticity, luxuries",
@@ -5111,12 +5111,13 @@
     "alt_text": [
       "Title: my income rose 10% and i became unbearable. Meme multiple choice. Your income rises 10%. You buy 30% more fancy cheese. Fancy cheese is: A: an inferior good. B: a complement to sadness. C: a normal good, income elasticity 3. D: a personality. me: D. ask me about my cheese. C. Income elasticity = 30% ÷ 10% = 3. Above 1 means a normal good that is a luxury."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T01:42:19Z",
+    "instagram_link": "https://www.instagram.com/p/DhmEnKRilQU/",
     "queue_order": 33,
     "planned_date": "2026-12-30",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "17988153399133308"
   },
   {
     "id": "N019",
