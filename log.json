@@ -5190,7 +5190,7 @@
   },
   {
     "id": "N022",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "1",
     "concept": "terms of trade",
@@ -5203,12 +5203,13 @@
     "alt_text": [
       "Title: trade negotiations between two broke countries. Meme chat with island next door (fish costs them 4 coconuts to make). You: i’ll sell you fish. 5 coconuts each / island next door: i can make my own for 4 / You: ok 3 / island next door: what does it cost YOU / You: that’s private / island next door: it’s 1 isn’t it / You: .3 is my final offer / island next door: deal. terms of trade must fall between the two opportunity costs, or one side is better off staying home."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T12:42:21Z",
+    "instagram_link": "https://www.instagram.com/p/DhnQKO2Dg9h/",
     "queue_order": 37,
     "planned_date": "2026-12-31",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18033996092870660"
   },
   {
     "id": "N023",
