@@ -5144,7 +5144,7 @@
   },
   {
     "id": "N020",
-    "date": null,
+    "date": "2026-12-30",
     "course": "AP Micro",
     "unit": "2",
     "concept": "elasticity along a linear demand curve",
@@ -5157,12 +5157,13 @@
     "alt_text": [
       "Title: one straight line, two personalities. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Quantity. Labels: unit elastic. The face says: raise it $1 and i walk; whatever. it’s cheap. on a linear demand curve, demand is elastic at high prices and inelastic at low prices. Slope is constant, elasticity isn’t."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2026-12-31T02:42:13Z",
+    "instagram_link": "https://www.instagram.com/p/DhmLd69iNqX/",
     "queue_order": 35,
     "planned_date": "2026-12-30",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "18126288455081740"
   },
   {
     "id": "N021",
