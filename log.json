@@ -5489,7 +5489,7 @@
   },
   {
     "id": "N035",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "3",
     "concept": "marginal cost and marginal product",
@@ -5502,12 +5502,13 @@
     "alt_text": [
       "Title: MP and MC have never been happy on the same day. Meme with two characters. Marginal product: “worker 9 made one (1) sandwich.” Marginal cost: “and that sandwich cost $120.” when marginal product rises, marginal cost falls, and the other way around. MC is the mirror image of MP."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-01T00:12:07Z",
+    "instagram_link": "https://www.instagram.com/p/DhofGIvDuZz/",
     "queue_order": 50,
     "planned_date": "2026-12-31",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "18133791187883530"
   },
   {
     "id": "N036",
