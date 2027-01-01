@@ -5558,7 +5558,7 @@
   },
   {
     "id": "N038",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "6",
     "concept": "per-unit subsidy to producers",
@@ -5571,12 +5571,13 @@
     "alt_text": [
       "Title: the government paid them to make more broccoli. Meme graph with a yellow face. Vertical axis: Price. Horizontal axis: Broccoli. Labels: S1, S2, D. The face says: why is there MORE of it. a per-unit subsidy to sellers shifts supply right: price falls and quantity rises."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-01T01:42:18Z",
+    "instagram_link": "https://www.instagram.com/p/Dhopa1JDLHq/",
     "queue_order": 53,
     "planned_date": "2026-12-31",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "18123535109593973"
   },
   {
     "id": "N039",
