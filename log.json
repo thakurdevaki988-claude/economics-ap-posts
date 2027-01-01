@@ -5512,7 +5512,7 @@
   },
   {
     "id": "N036",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "6",
     "concept": "antitrust policy",
@@ -5525,12 +5525,13 @@
     "alt_text": [
       "Title: his only competitor disappeared after lunch. Meme poster: MISSING, The Other Company. Last seen: signing something over dessert. Its rival says: “we’re one big family now”. Prices since: up 40%. antitrust laws block mergers and collusion that give firms too much market power."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-01T00:42:06Z",
+    "instagram_link": "https://www.instagram.com/p/DhoihrljLzl/",
     "queue_order": 51,
     "planned_date": "2026-12-31",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "17956189050057584"
   },
   {
     "id": "N037",
