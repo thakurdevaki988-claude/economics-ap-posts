@@ -5535,7 +5535,7 @@
   },
   {
     "id": "N037",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Macro",
     "unit": "3",
     "concept": "demand-pull versus cost-push inflation",
@@ -5548,12 +5548,13 @@
     "alt_text": [
       "Title: who raised the price of everything? Meme court case, The People v. Inflation. Suspect 1: Demand-Pull. seen shopping. Suspect 2: Cost-Push. seen near the oil. Clue: real GDP was found lower than before. Verdict: Cost-Push. guilty. demand-pull: AD shifts right, output up. Cost-push: SRAS shifts left, output down. Look at real GDP to tell them apart."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-01T01:12:10Z",
+    "instagram_link": "https://www.instagram.com/p/Dhol9oMiF_F/",
     "queue_order": 52,
     "planned_date": "2026-12-31",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "17953127844365256"
   },
   {
     "id": "N038",
