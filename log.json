@@ -5719,7 +5719,7 @@
   },
   {
     "id": "N045",
-    "date": null,
+    "date": "2027-01-01",
     "course": "AP Micro",
     "unit": "exam tips",
     "concept": "exam: FRQ reading period",
@@ -5732,12 +5732,13 @@
     "alt_text": [
       "Title: my notes from the 10-minute reading period. Meme of a graded exam answer. Question: Reading period: 10 minutes. Read the questions and plan your answers. Student writes: 1. read question 1; 2. see part (d). close booklet; 3. think about soup. Grader: 3 is not a plan. sketch the graphs. use the 10-minute reading period to read all three questions, sketch the graphs and pick the easiest one to start with."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-01T14:12:05Z",
+    "instagram_link": "https://www.instagram.com/p/Dhp_OIYjtva/",
     "queue_order": 60,
     "planned_date": "2027-01-01",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18119211353269249"
   },
   {
     "id": "N046",
