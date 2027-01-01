@@ -5742,7 +5742,7 @@
   },
   {
     "id": "N046",
-    "date": null,
+    "date": "2027-01-01",
     "course": "AP Micro",
     "unit": "2",
     "concept": "demand: expected future prices",
@@ -5755,12 +5755,13 @@
     "alt_text": [
       "Title: someone said “prices might go up tomorrow”. Meme news broadcast. Headline: Rumor empties toilet paper aisle The character says: “i bought 200 rolls. for one person. me.” Ticker: DEMAND SHIFTS RIGHT TODAY / TOMORROW: STILL A RUMOR. if buyers expect higher prices later, demand shifts right today. The price goes up now."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-01T14:42:17Z",
+    "instagram_link": "https://www.instagram.com/p/DhqCrelDJTW/",
     "queue_order": 61,
     "planned_date": "2027-01-01",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "17929189677225897"
   },
   {
     "id": "N047",
