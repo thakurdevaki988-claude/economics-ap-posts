@@ -5581,7 +5581,7 @@
   },
   {
     "id": "N039",
-    "date": null,
+    "date": "2026-12-31",
     "course": "AP Micro",
     "unit": "5",
     "concept": "labor demand shifters",
@@ -5594,12 +5594,13 @@
     "alt_text": [
       "Title: what a worried employee types at lunch. Meme search bar with suggestions: will they still need me if our product gets cheaper; will they still need me if the machine gets cheaper; will they still need me if i get more productive; will they still need me if i ask for a raise (move along); will they still need me if the machine has a nicer laugh. labor demand shifts with the product’s price, productivity and the price of other inputs. Not with the wage."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-01T02:12:14Z",
+    "instagram_link": "https://www.instagram.com/p/Dhos1dnCBAw/",
     "queue_order": 54,
     "planned_date": "2026-12-31",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "18143908735653261"
   },
   {
     "id": "N040",
