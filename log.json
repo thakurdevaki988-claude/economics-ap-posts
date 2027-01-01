@@ -5627,7 +5627,7 @@
   },
   {
     "id": "N041",
-    "date": null,
+    "date": "2027-01-01",
     "course": "AP Macro",
     "unit": "6",
     "concept": "supply of a currency in the FX market",
@@ -5640,12 +5640,13 @@
     "alt_text": [
       "Title: everyone here wants foreign stuff. Meme graph with a yellow face. Vertical axis: Yen per dollar. Horizontal axis: Quantity of dollars. Labels: S1, S2, D. The face says: there are too many of us out here. to buy imports, people supply their own currency. More supply of dollars makes the dollar depreciate."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-01T12:11:59Z",
+    "instagram_link": "https://www.instagram.com/p/DhpxelUjJ2x/",
     "queue_order": 56,
     "planned_date": "2027-01-01",
-    "block": "morning"
+    "block": "morning",
+    "media_id": "18114097729946639"
   },
   {
     "id": "N042",
