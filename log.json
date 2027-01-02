@@ -5926,7 +5926,7 @@
   },
   {
     "id": "N054",
-    "date": null,
+    "date": "2027-01-02",
     "course": "AP Macro",
     "unit": "3",
     "concept": "determinants of SRAS: productivity and wages",
@@ -5939,12 +5939,13 @@
     "alt_text": [
       "Title: SRAS shifts for all the wrong reasons. Meme dating profile for SRAS, slopes up, moves a lot. About me: Oil gets expensive, I leave. Nothing personal. I’m looking for: Cheap inputs and productive people. My red flag: One wage increase and I’m already packing. SRAS shifts with input prices, productivity, expected inflation and supply shocks. A change in the price level moves you along it."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-02T17:42:21Z",
+    "instagram_link": "https://www.instagram.com/p/Dhs8EnhCKSG/",
     "queue_order": 69,
     "planned_date": "2027-01-01",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "18123985322085484"
   },
   {
     "id": "N055",
