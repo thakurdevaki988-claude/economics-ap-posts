@@ -5949,7 +5949,7 @@
   },
   {
     "id": "N055",
-    "date": null,
+    "date": "2027-01-02",
     "course": "AP Micro",
     "unit": "6",
     "concept": "progressive and regressive taxes",
@@ -5962,12 +5962,13 @@
     "alt_text": [
       "Title: tax forecast by income. Meme weather forecast. progressive: rich pay a higher %. mild complaining on yachts.; flat rate: everyone pays 10%. everyone sighs equally.; regressive: $5 fee. for him a tip. for you, lunch. progressive: the rate rises with income. Regressive: it takes a bigger share from low incomes. Proportional: same rate for all."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-02T18:12:17Z",
+    "instagram_link": "https://www.instagram.com/p/Dhs_f29CL0h/",
     "queue_order": 70,
     "planned_date": "2027-01-01",
-    "block": "evening"
+    "block": "evening",
+    "media_id": "18110177333373698"
   },
   {
     "id": "N056",
