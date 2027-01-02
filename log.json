@@ -5880,7 +5880,7 @@
   },
   {
     "id": "N052",
-    "date": null,
+    "date": "2027-01-02",
     "course": "AP Micro",
     "unit": "1",
     "concept": "PPC: technology in one good",
@@ -5893,12 +5893,13 @@
     "alt_text": [
       "Title: they improved the pizza robot. only the pizza robot. Meme graph with a yellow face. Vertical axis: Books. Horizontal axis: Pizzas. Labels: PPC1, PPC2. The face says: nothing for books? ok. better technology for one good pivots the PPC: that intercept moves out, the other one stays."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-02T13:12:00Z",
+    "instagram_link": "https://www.instagram.com/p/DhsdI3xjssv/",
     "queue_order": 67,
     "planned_date": "2027-01-01",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18129858064936564"
   },
   {
     "id": "N053",
