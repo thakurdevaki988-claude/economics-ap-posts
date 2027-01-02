@@ -5857,7 +5857,7 @@
   },
   {
     "id": "N051",
-    "date": null,
+    "date": "2027-01-02",
     "course": "AP Macro",
     "unit": "2",
     "concept": "real GDP per capita",
@@ -5870,12 +5870,13 @@
     "alt_text": [
       "Title: economy doubled. population tripled. Meme news broadcast. Headline: Record GDP, record line for GDP The character says: “biggest pizza in our history. one olive each.” Ticker: REAL GDP x2 / POPULATION x3 / GDP PER PERSON: DOWN A THIRD. real GDP per capita = real GDP ÷ population. If people grow faster than output, each person has less."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-02T12:42:13Z",
+    "instagram_link": "https://www.instagram.com/p/DhsZuHqCJ5s/",
     "queue_order": 66,
     "planned_date": "2027-01-01",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18157829821556916"
   },
   {
     "id": "N052",
