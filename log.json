@@ -5834,7 +5834,7 @@
   },
   {
     "id": "N050",
-    "date": null,
+    "date": "2027-01-02",
     "course": "AP Micro",
     "unit": "5",
     "concept": "perfectly competitive labor market, wage taker",
@@ -5847,12 +5847,13 @@
     "alt_text": [
       "Title: one small firm tried to pay less. Meme court case, Firm #88 v. The Going Wage. Market wage: $15. Firm offered: $14 and “exposure”. Applicants: 0. Verdict: pay $15 or make the sandwiches yourself. in a competitive labor market a firm is a wage taker: the market sets the wage, and MRC = wage."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-02T12:12:04Z",
+    "instagram_link": "https://www.instagram.com/p/DhsWRhWCHJZ/",
     "queue_order": 65,
     "planned_date": "2027-01-01",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18120870896010540"
   },
   {
     "id": "N051",
