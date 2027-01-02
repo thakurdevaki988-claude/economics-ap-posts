@@ -5903,7 +5903,7 @@
   },
   {
     "id": "N053",
-    "date": null,
+    "date": "2027-01-02",
     "course": "AP Micro",
     "unit": "2",
     "concept": "demand: tastes and trends",
@@ -5916,12 +5916,13 @@
     "alt_text": [
       "Title: he was cool for eleven days. Meme tombstone at night. R.I.P. The Trend, a tuesday – the next saturday. your uncle bought one. it was over. when tastes change, demand shifts left at every price. A discount can’t bring the old curve back."
     ],
-    "status": "approved",
-    "published_time": null,
-    "instagram_link": null,
+    "status": "published",
+    "published_time": "2027-01-02T17:12:06Z",
+    "instagram_link": "https://www.instagram.com/p/Dhs4nkEDfe_/",
     "queue_order": 68,
     "planned_date": "2027-01-01",
-    "block": "afternoon"
+    "block": "afternoon",
+    "media_id": "18027362705986651"
   },
   {
     "id": "N054",
